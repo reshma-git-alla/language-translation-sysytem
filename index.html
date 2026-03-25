@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 9 | Machine Translation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">Natural Language Processing</p>
+      <h1>Machine Translation From One Language to Another</h1>
+      <p class="intro">
+        This demo translates short sentences using a rule-based NLP pipeline with phrase matching,
+        word-level lookup, and punctuation-aware reconstruction.
+      </p>
+    </section>
+
+    <section class="panel">
+      <div class="controls">
+        <label>
+          Source language
+          <select id="sourceLanguage"></select>
+        </label>
+        <label>
+          Target language
+          <select id="targetLanguage"></select>
+        </label>
+      </div>
+
+      <label class="full-width">
+        Enter text
+        <textarea id="sourceText" rows="5" placeholder="Type a sentence such as: Hello, how are you?"></textarea>
+      </label>
+
+      <div class="actions">
+        <button id="translateButton" type="button">Translate</button>
+        <button id="swapButton" class="ghost" type="button">Swap languages</button>
+        <button id="exampleButton" class="ghost" type="button">Load example</button>
+      </div>
+
+      <div class="output-grid">
+        <article class="card">
+          <h2>Translated Text</h2>
+          <p id="translatedText">Your translation will appear here.</p>
+        </article>
+        <article class="card">
+          <h2>How it worked</h2>
+          <ul id="translationMeta" class="meta-list"></ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

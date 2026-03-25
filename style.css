@@ -1,0 +1,193 @@
+:root {
+  --bg: #eef5ff;
+  --ink: #16324f;
+  --muted: #5f7490;
+  --panel: #ffffff;
+  --accent: #2f6fdd;
+  --accent-dark: #1f57b5;
+  --line: #d8e5f6;
+  --shadow: 0 16px 34px rgba(47, 111, 221, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Noto Sans", sans-serif;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, #f7fbff 0%, #eef5ff 100%);
+}
+
+.shell {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 3.5rem;
+}
+
+.hero {
+  margin-bottom: 1.25rem;
+}
+
+.eyebrow,
+h1,
+h2,
+button,
+select,
+label {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.82rem;
+  color: var(--accent);
+}
+
+h1 {
+  margin: 0;
+  max-width: 14ch;
+  font-size: clamp(2.2rem, 4.6vw, 4rem);
+  line-height: 1.02;
+}
+
+.intro {
+  max-width: 60ch;
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.controls,
+.actions,
+.output-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.controls {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.output-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1.5rem;
+}
+
+label {
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.full-width {
+  margin-top: 1rem;
+}
+
+select,
+textarea,
+button {
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  font: inherit;
+}
+
+select,
+textarea {
+  background: #ffffff;
+  padding: 0.95rem 1rem;
+  color: var(--ink);
+}
+
+select:focus,
+textarea:focus {
+  outline: 2px solid rgba(47, 111, 221, 0.18);
+  border-color: var(--accent);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.actions {
+  grid-template-columns: repeat(3, minmax(0, max-content));
+  margin-top: 1rem;
+}
+
+button {
+  padding: 0.9rem 1.2rem;
+  cursor: pointer;
+  transition: transform 140ms ease, background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  font-weight: 500;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+#translateButton {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+#translateButton:hover {
+  background: var(--accent-dark);
+}
+
+.ghost {
+  background: #f7fbff;
+  color: var(--accent-dark);
+}
+
+.card {
+  min-height: 220px;
+  padding: 1.2rem;
+  border-radius: 18px;
+  background: #fbfdff;
+  border: 1px solid var(--line);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: var(--accent-dark);
+}
+
+#translatedText {
+  margin: 0;
+  font-size: 1.18rem;
+  line-height: 1.7;
+}
+
+.meta-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+  .controls,
+  .output-grid,
+  .actions {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    max-width: none;
+  }
+}
